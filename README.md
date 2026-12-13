@@ -57,8 +57,3 @@ flutter build apk --release
 ## Статус
 
 🚧 MVP в разработке. Текущий этап и дорожная карта — в [PRODUCT.md](PRODUCT.md#7-дорожная-карта-mvp).
-
-## Фото для демо
-
-![Вход в третий корпус МАИ](app/assets/demo/demo-photo.webp)
-
