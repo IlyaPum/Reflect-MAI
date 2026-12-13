@@ -36,6 +36,7 @@ flutter:
   uses-material-design: true
 
   assets:
+    - assets/mai/
     # Офлайн-база (этап 3); карта — тайлы OSM района МАИ, зум 16–18 (этап 1).
     # Тайлы лежат в assets/map/{z}/{x}/ — Flutter не рекурсивен, поэтому
     # каждая x-папка перечислена явно (генерируется tools/download_tiles.dart).

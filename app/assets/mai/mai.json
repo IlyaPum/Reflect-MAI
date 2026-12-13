@@ -1,0 +1,15 @@
+{
+  "image": "assets/mai/mai.webp",
+  "projection": "EPSG:3857",
+  "boundsWgs84": {
+    "west": 37.490725100400695,
+    "south": 55.80574035399517,
+    "east": 37.50709489959931,
+    "north": 55.814939102516085
+  },
+  "width": 4096,
+  "height": 4096,
+  "attribution": "© OpenStreetMap contributors",
+  "license": "https://www.openstreetmap.org/copyright",
+  "source": "https://github.com/Krupnikas/osm-racing/blob/7a62f053879ebe945ef722d6c7a472ee9e686474/data/osm/moscow.osm.pbf"
+}
