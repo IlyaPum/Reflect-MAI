@@ -11,6 +11,6 @@ document.getElementById('photo-action').onclick=()=>show('camera-screen');
 document.getElementById('camera-back').onclick=()=>show('map-screen');
 document.getElementById('zoom-in').onclick=()=>map.zoomIn();
 document.getElementById('zoom-out').onclick=()=>map.zoomOut();
-document.getElementById('photo-input').onchange=e=>{const file=e.target.files?.[0];if(!file)return;if(selectedPhotoUrl)URL.revokeObjectURL(selectedPhotoUrl);selectedPhotoUrl=URL.createObjectURL(file);document.getElementById('camera-image').style.backgroundImage=`url("${selectedPhotoUrl}")`;setTimeout(analyze,750);e.target.value=''};
+document.getElementById('photo-input').onchange=e=>{const file=e.target.files?.[0];if(!file)return;if(selectedPhotoUrl)URL.revokeObjectURL(selectedPhotoUrl);selectedPhotoUrl=URL.createObjectURL(file);const preview=new Image();preview.onload=()=>{document.getElementById('camera-image').style.backgroundImage=`url("${selectedPhotoUrl}")`;setTimeout(analyze,1100)};preview.onerror=analyze;preview.src=selectedPhotoUrl;e.target.value=''};
 initMap();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});

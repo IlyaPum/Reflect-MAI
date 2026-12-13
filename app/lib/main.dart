@@ -131,7 +131,7 @@ class _ReflectDemoState extends State<ReflectDemo> {
   ]);
 
   Widget cameraView() => Stack(fit: StackFit.expand, children: [
-    photo == null ? Image.asset('assets/demo/fallback.jpg', fit: BoxFit.cover) :
+    photo == null ? Image.asset('assets/demo/demo-photo.webp', fit: BoxFit.cover) :
       Image.memory(photo!, fit: BoxFit.cover),
     const DecoratedBox(decoration: BoxDecoration(gradient: LinearGradient(
       begin: Alignment.topCenter, end: Alignment.bottomCenter,
