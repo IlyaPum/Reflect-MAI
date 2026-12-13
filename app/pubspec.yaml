@@ -1,5 +1,5 @@
 name: reflect_app
-description: "Reflect — автономный офлайн-навигатор по кампусу МАИ без GPS: позиционирование по фото здания и датчикам движения."
+description: "Reflect — определение местоположения по фотографии ориентира без GPS."
 publish_to: 'none'
 
 version: 0.1.0+1
@@ -22,6 +22,7 @@ dependencies:
 
   # Камера и метаданные (этап 2 — сбор базы)
   camera: ^0.11.0
+  image_picker: ^1.1.2
   native_exif: ^0.7.0
 
   # ML на устройстве (этап 3)
@@ -37,6 +38,7 @@ flutter:
 
   assets:
     - assets/mai/
+    - assets/demo/
     # Офлайн-база (этап 3); карта — тайлы OSM района МАИ, зум 16–18 (этап 1).
     # Тайлы лежат в assets/map/{z}/{x}/ — Flutter не рекурсивен, поэтому
     # каждая x-папка перечислена явно (генерируется tools/download_tiles.dart).
@@ -87,3 +89,8 @@ flutter:
     - assets/map/18/158413/
     - assets/map/18/158414/
     - assets/db/
+
+  fonts:
+    - family: Murs
+      fonts:
+        - asset: assets/demo/MursGothic-WideDark.ttf

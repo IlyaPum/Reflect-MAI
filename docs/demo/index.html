@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f6f4">
+  <title>Reflect — демо</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="phone" aria-live="polite">
+    <section class="screen welcome active" id="welcome">
+      <div class="welcome-logo" aria-hidden="true">➤</div>
+      <div class="welcome-copy">
+        <h1>Начните работу с Reflect</h1>
+        <p>Определите своё местоположение по фотографии. Карта работает без GPS.</p>
+        <button id="open-map" class="primary">Открыть карту <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <section class="screen map-screen" id="map-screen">
+      <div id="map" aria-label="Интерактивная карта территории МАИ"></div>
+      <div class="map-top"><span class="brand">Reflect</span><span class="offline">● Карта офлайн</span></div>
+      <div class="map-tools"><button id="zoom-in" aria-label="Приблизить">+</button><button id="zoom-out" aria-label="Отдалить">−</button></div>
+      <div class="map-bottom" id="map-bottom">
+        <span class="eyebrow" id="map-eyebrow">ВАША ГЕОЛОКАЦИЯ</span>
+        <h2 id="map-title">Где вы находитесь?</h2>
+        <p id="map-subtitle">Сфотографируйте ориентир, и Reflect покажет точку на карте.</p>
+        <button class="primary" id="photo-action">Определить по фото <span aria-hidden="true">→</span></button>
+      </div>
+      <small class="attribution">© OpenStreetMap contributors</small>
+    </section>
+
+    <section class="screen camera-screen" id="camera-screen">
+      <div class="camera-image" id="camera-image"></div>
+      <div class="camera-shade"></div>
+      <div class="camera-header"><button class="round dark" id="camera-back" aria-label="Назад">‹</button><span>Ваша геолокация</span></div>
+      <div class="scan-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="camera-footer"><p>Наведите камеру на фасад</p><span>Выберите готовый снимок</span><label class="shutter" for="photo-input" aria-label="Выбрать фотографию"><span></span></label><input id="photo-input" type="file" accept="image/*"></div>
+    </section>
+
+    <section class="screen analysis-screen" id="analysis-screen">
+      <div class="analysis-orb"></div>
+      <div class="analysis-copy"><h2>Изучаю снимок</h2><p>Сопоставляю фотографию с базой визуальных ориентиров</p><div class="progress"><span></span></div><div class="steps"><div id="step-1"><b>✓</b><span>Обработка фото</span></div><div id="step-2"><b>2</b><span>Поиск места</span></div><div id="step-3"><b>3</b><span>Определение координат</span></div></div></div>
+    </section>
+  </main>
+  <script src="assets/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
