@@ -1,0 +1,199 @@
+{
+  "model": "dinov2_small",
+  "dim": 384,
+  "count": 24,
+  "records": [
+    {
+      "photo_id": "IMG_20261102_115624",
+      "session_id": "2026:11:02 11:56:24",
+      "lat": 55.81163406361111,
+      "lon": 37.50026702861111,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_115624.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_115625",
+      "session_id": "2026:11:02 11:56:25",
+      "lat": 55.81163406361111,
+      "lon": 37.50026702861111,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_115625.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_115627",
+      "session_id": "2026:11:02 11:56:27",
+      "lat": 55.81163406361111,
+      "lon": 37.50026702861111,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_115627.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_115710",
+      "session_id": "2026:11:02 11:57:10",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_115710.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_115711",
+      "session_id": "2026:11:02 11:57:11",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_115711.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_115753",
+      "session_id": "2026:11:02 11:57:53",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_115753.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_115755",
+      "session_id": "2026:11:02 11:57:55",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_115755.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_115849",
+      "session_id": "2026:11:02 11:58:49",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_115849.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_115953",
+      "session_id": "2026:11:02 11:59:53",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_115953.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_115956",
+      "session_id": "2026:11:02 11:59:56",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_115956.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_120125",
+      "session_id": "2026:11:02 12:01:25",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_120125.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_120126",
+      "session_id": "2026:11:02 12:01:26",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_120126.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_120211",
+      "session_id": "2026:11:02 12:02:11",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_120211.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_120216",
+      "session_id": "2026:11:02 12:02:16",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_120216.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_120235",
+      "session_id": "2026:11:02 12:02:35",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_120235.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_120237",
+      "session_id": "2026:11:02 12:02:37",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_120237.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_120505",
+      "session_id": "2026:11:02 12:05:05",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_120505.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_120508",
+      "session_id": "2026:11:02 12:05:08",
+      "lat": 55.811401366944445,
+      "lon": 37.50139236444444,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_120508.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_120614",
+      "session_id": "2026:11:02 12:06:14",
+      "lat": 55.811161041111106,
+      "lon": 37.50130462638889,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_120614.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_120615",
+      "session_id": "2026:11:02 12:06:15",
+      "lat": 55.811161041111106,
+      "lon": 37.50130462638889,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_120615.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_120616",
+      "session_id": "2026:11:02 12:06:16",
+      "lat": 55.811161041111106,
+      "lon": 37.50130462638889,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_120616.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_120621",
+      "session_id": "2026:11:02 12:06:21",
+      "lat": 55.811161041111106,
+      "lon": 37.50130462638889,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_120621.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_120622",
+      "session_id": "2026:11:02 12:06:22",
+      "lat": 55.811161041111106,
+      "lon": 37.50130462638889,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_120622.jpg"
+    },
+    {
+      "photo_id": "IMG_20261102_120623",
+      "session_id": "2026:11:02 12:06:23",
+      "lat": 55.811161041111106,
+      "lon": 37.50130462638889,
+      "gps_reliable": true,
+      "file": "data/photos/IMG_20261102_120623.jpg"
+    }
+  ]
+}
